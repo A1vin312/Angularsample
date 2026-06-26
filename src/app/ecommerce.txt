@@ -1,0 +1,18 @@
+a home page 
+product page
+contact us page
+navbar
+footer
+card
+accordian
+form
+left side form and right side map
+carousel
+
+
+products kanikanayit card  (only 1 card )
+ng g c component name page
+ng g c component ui navbar
+router link  
+
+ng new <proj name>
